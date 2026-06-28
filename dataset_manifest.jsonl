@@ -1,0 +1,15 @@
+{"description": "One rich record per combined 1,500-question benchmark item, including metadata and ground-truth rows.", "path": "json/questions.jsonl", "record_count": 1500}
+{"description": "Combined 1,500-row manifest converted from CSV.", "path": "json/manifest.jsonl", "record_count": 1500}
+{"description": "Generated-additional manifest converted from CSV.", "path": "json/generated_manifest.jsonl", "record_count": 1133}
+{"description": "Combined annotated questions CSV converted to JSONL.", "path": "json/annotated_questions.jsonl", "record_count": 1500}
+{"description": "Generated annotated questions CSV converted to JSONL.", "path": "json/generated_annotated_questions.jsonl", "record_count": 1133}
+{"description": "Alias of annotated_questions.jsonl for compatibility with earlier data_v2 exports.", "path": "json/source_queries.jsonl", "record_count": 1500}
+{"description": "CSV row numbers included in the combined 1,500-question benchmark.", "path": "json/table_question_row_numbers.jsonl", "record_count": 1500}
+{"description": "Augmented dataset summary.", "path": "json/summary.jsonl", "record_count": 1}
+{"description": "Generated-question validation summary.", "path": "json/generated_validation_summary.jsonl", "record_count": 1}
+{"description": "Copied SQLite database referenced by the augmented dataset.", "path": "sqling/database.db", "record_count": null}
+{"description": "SQL-focused JSONL for the 1,500 combined benchmark questions.", "path": "sqling/question_sql.jsonl", "record_count": 1500}
+{"description": "SQL-focused JSONL for all combined annotated rows.", "path": "sqling/source_sql_queries.jsonl", "record_count": 1500}
+{"description": "SQL-focused JSONL for generated annotated rows.", "path": "sqling/generated_source_sql_queries.jsonl", "record_count": 1133}
+{"description": "Source SQL queries for the 1,500 combined benchmark questions.", "path": "sqling/queries.sql", "record_count": 1500}
+{"description": "Ground-truth SQL queries for the 1,500 combined benchmark questions.", "path": "sqling/ground_truth_queries.sql", "record_count": 1500}
